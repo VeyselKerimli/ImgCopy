@@ -1,0 +1,5 @@
+{
+  "name": "ImgCopy",
+  "description": "Yapay zeka destekli görsel analiz ve prompt oluşturma aracı.",
+  "requestFramePermissions": []
+}
